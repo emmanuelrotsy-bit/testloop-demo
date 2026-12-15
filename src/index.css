@@ -1,0 +1,13 @@
+:root {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #2b2118;
+  background: #fbf7f1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}

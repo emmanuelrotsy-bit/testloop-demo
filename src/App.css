@@ -1,0 +1,114 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  border-bottom: 1px solid #e6dccd;
+}
+
+.logo {
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+.nav button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border: none;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.nav button.active {
+  border-bottom: 2px solid #c2611f;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+/* Titre volontairement petit : premier défaut à faire corriger par un testeur. */
+.home-title {
+  font-size: 16px;
+}
+
+.lead {
+  color: #6b5a48;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid #e6dccd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  max-width: 420px;
+}
+
+.form label {
+  display: grid;
+  gap: 4px;
+}
+
+.form input,
+.form textarea {
+  padding: 8px;
+  border: 1px solid #cdbfa9;
+  border-radius: 4px;
+  font: inherit;
+}
+
+/* Bouton collé au champ au-dessus : deuxième défaut volontaire. */
+.submit {
+  margin-top: -12px;
+  justify-self: start;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 4px;
+  background: #c2611f;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.error {
+  margin: 0;
+  color: #b3261e;
+}
+
+.success {
+  color: #2e6b34;
+}
+
+.footer {
+  padding: 16px 32px;
+  border-top: 1px solid #e6dccd;
+  color: #6b5a48;
+  font-size: 14px;
+}
