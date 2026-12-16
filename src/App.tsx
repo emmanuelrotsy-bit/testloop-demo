@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { Home } from './pages/Home'
+import { Commande } from './pages/Commande'
 import { Contact } from './pages/Contact'
 import './App.css'
 
-type Page = 'accueil' | 'contact'
+type Page = 'accueil' | 'commande' | 'contact'
 
-/** Petite app de démonstration pour TestLoop : deux pages, navigation sans routeur. */
+/** Petite app de démonstration pour TestLoop : trois pages, navigation sans routeur. */
 export default function App() {
   const [page, setPage] = useState<Page>('accueil')
 
@@ -17,12 +18,15 @@ export default function App() {
           <button className={page === 'accueil' ? 'active' : ''} onClick={() => setPage('accueil')}>
             Accueil
           </button>
+          <button className={page === 'commande' ? 'active' : ''} onClick={() => setPage('commande')}>
+            Commande
+          </button>
           <button className={page === 'contact' ? 'active' : ''} onClick={() => setPage('contact')}>
             Contact
           </button>
         </nav>
       </header>
-      <main className="main">{page === 'accueil' ? <Home /> : <Contact />}</main>
+      <main className="main">{page === 'accueil' ? <Home /> : page === 'commande' ? <Commande /> : <Contact />}</main>
       <footer className="footer">© 2026 Atelier Lumière — application de démonstration TestLoop</footer>
     </div>
   )
