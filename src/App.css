@@ -77,6 +77,7 @@
 }
 
 .form input,
+.form select,
 .form textarea {
   padding: 8px;
   border: 1px solid #cdbfa9;
