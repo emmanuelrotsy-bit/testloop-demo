@@ -9,7 +9,8 @@
   justify-content: space-between;
   align-items: center;
   padding: 16px 32px;
-  border-bottom: 1px solid #e6dccd;
+  background: linear-gradient(90deg, #1e3a8a, #3b82f6);
+  color: #fff;
 }
 
 .logo {
@@ -22,12 +23,17 @@
   padding: 6px 12px;
   border: none;
   background: none;
+  color: inherit;
   font: inherit;
   cursor: pointer;
 }
 
+.nav button.bold {
+  font-weight: bold;
+}
+
 .nav button.active {
-  border-bottom: 2px solid #c2611f;
+  border-bottom: 2px solid #fff;
 }
 
 .main {
@@ -77,6 +83,7 @@
 }
 
 .form input,
+.form select,
 .form textarea {
   padding: 8px;
   border: 1px solid #cdbfa9;
