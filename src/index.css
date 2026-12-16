@@ -10,4 +10,6 @@
 
 body {
   margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fbf7f1 0%, #f6e6d2 55%, #efc9a3 100%) fixed;
 }
