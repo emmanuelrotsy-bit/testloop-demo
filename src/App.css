@@ -30,6 +30,47 @@
   border-bottom: 2px solid #c2611f;
 }
 
+.content {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  padding: 32px 32px 32px 0;
+}
+
+.ad {
+  padding: 16px;
+  border: 1px dashed #cdbfa9;
+  border-radius: 8px;
+  background: #fff7ea;
+}
+
+.ad h2 {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+.ad-label {
+  color: #6b5a48;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.ad-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #c2611f;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
 .main {
   flex: 1;
   width: 100%;

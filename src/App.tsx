@@ -22,7 +22,17 @@ export default function App() {
           </button>
         </nav>
       </header>
-      <main className="main">{page === 'accueil' ? <Home /> : <Contact />}</main>
+      <div className="content">
+        <main className="main">{page === 'accueil' ? <Home /> : <Contact />}</main>
+        <aside className="sidebar">
+          <section className="ad">
+            <span className="ad-label">Publicité</span>
+            <h2>Offre de printemps</h2>
+            <p>-20 % sur toutes les suspensions jusqu’à la fin du mois.</p>
+            <button className="ad-button">Découvrir</button>
+          </section>
+        </aside>
+      </div>
       <footer className="footer">© 2026 Atelier Lumière — application de démonstration TestLoop</footer>
     </div>
   )
