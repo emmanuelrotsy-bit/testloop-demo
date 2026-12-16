@@ -18,7 +18,7 @@ export default function App() {
           <button className={page === 'accueil' ? 'active' : ''} onClick={() => setPage('accueil')}>
             Accueil
           </button>
-          <button className={page === 'commande' ? 'active' : ''} onClick={() => setPage('commande')}>
+          <button className={page === 'commande' ? 'bold active' : 'bold'} onClick={() => setPage('commande')}>
             Commande
           </button>
           <button className={page === 'contact' ? 'active' : ''} onClick={() => setPage('contact')}>
