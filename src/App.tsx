@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { Home } from './pages/Home'
 import { Contact } from './pages/Contact'
+import { Help } from './pages/Help'
 import './App.css'
 
-type Page = 'accueil' | 'contact'
+type Page = 'accueil' | 'contact' | 'aide'
 
 /** Petite app de démonstration pour TestLoop : deux pages, navigation sans routeur. */
 export default function App() {
@@ -20,9 +21,12 @@ export default function App() {
           <button className={page === 'contact' ? 'active' : ''} onClick={() => setPage('contact')}>
             Contact
           </button>
+          <button className={page === 'aide' ? 'active' : ''} onClick={() => setPage('aide')}>
+            Aide
+          </button>
         </nav>
       </header>
-      <main className="main">{page === 'accueil' ? <Home /> : <Contact />}</main>
+      <main className="main">{page === 'accueil' ? <Home /> : page === 'contact' ? <Contact /> : <Help />}</main>
       <footer className="footer">© 2026 Atelier Lumière — application de démonstration TestLoop</footer>
     </div>
   )
