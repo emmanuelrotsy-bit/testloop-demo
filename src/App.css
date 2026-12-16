@@ -10,6 +10,7 @@
   align-items: center;
   padding: 16px 32px;
   border-bottom: 1px solid #e6dccd;
+  background: #dbeafe;
 }
 
 .logo {
@@ -57,7 +58,7 @@
   padding: 16px;
   border: 1px solid #e6dccd;
   border-radius: 8px;
-  background: #fff;
+  background: #dbeafe;
 }
 
 .card h2 {
