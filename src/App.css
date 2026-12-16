@@ -26,6 +26,11 @@
   cursor: pointer;
 }
 
+.nav button.nav-contact {
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
 .nav button.active {
   border-bottom: 2px solid #c2611f;
 }
