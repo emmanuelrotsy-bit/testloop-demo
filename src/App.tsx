@@ -22,7 +22,17 @@ export default function App() {
           </button>
         </nav>
       </header>
-      <main className="main">{page === 'accueil' ? <Home /> : <Contact />}</main>
+      <div className="body">
+        <aside className="sidebar">
+          <p className="sidebar-title">Laissez la lumière raconter votre intérieur</p>
+          <p className="sidebar-text">
+            Une lampe bien choisie transforme une pièce en refuge. Offrez à vos soirées la douceur d’un luminaire
+            qui vous ressemble.
+          </p>
+          <p className="sidebar-cta">Craquez pour la lumière de vos rêves ✨</p>
+        </aside>
+        <main className="main">{page === 'accueil' ? <Home /> : <Contact />}</main>
+      </div>
       <footer className="footer">© 2026 Atelier Lumière — application de démonstration TestLoop</footer>
     </div>
   )
