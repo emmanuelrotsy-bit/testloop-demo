@@ -84,9 +84,8 @@
   font: inherit;
 }
 
-/* Bouton collé au champ au-dessus : deuxième défaut volontaire. */
 .submit {
-  margin-top: -12px;
+  margin-top: 8px;
   justify-self: start;
   padding: 8px 20px;
   border: none;
