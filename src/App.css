@@ -41,6 +41,7 @@
 /* Titre volontairement petit : premier défaut à faire corriger par un testeur. */
 .home-title {
   font-size: 16px;
+  font-weight: bold;
 }
 
 .lead {
