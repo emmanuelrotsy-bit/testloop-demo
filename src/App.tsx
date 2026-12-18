@@ -5,6 +5,8 @@ import './App.css'
 
 type Page = 'accueil' | 'contact'
 
+const today = new Date().toLocaleDateString('fr-FR', { dateStyle: 'full' })
+
 /** Petite app de démonstration pour TestLoop : deux pages, navigation sans routeur. */
 export default function App() {
   const [page, setPage] = useState<Page>('accueil')
@@ -23,7 +25,10 @@ export default function App() {
         </nav>
       </header>
       <main className="main">{page === 'accueil' ? <Home /> : <Contact />}</main>
-      <footer className="footer">© 2026 Atelier Lumière — application de démonstration TestLoop</footer>
+      <footer className="footer">
+        © 2026 Atelier Lumière — application de démonstration TestLoop —{' '}
+        {today}
+      </footer>
     </div>
   )
 }
