@@ -19,7 +19,7 @@ export function Contact() {
 
   return (
     <section>
-      <h1>Contact</h1>
+      <h1 className="contact-title">Contact</h1>
       <form className="form" onSubmit={handleSubmit} noValidate>
         <label>
           Nom
