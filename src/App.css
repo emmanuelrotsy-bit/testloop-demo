@@ -38,7 +38,6 @@
   padding: 32px;
 }
 
-/* Titre volontairement petit : premier défaut à faire corriger par un testeur. */
 .home-title {
   font-size: 16px;
 }
@@ -84,7 +83,6 @@
   font: inherit;
 }
 
-/* Bouton collé au champ au-dessus : deuxième défaut volontaire. */
 .submit {
   margin-top: -12px;
   justify-self: start;
@@ -95,6 +93,50 @@
   color: #fff;
   font: inherit;
   cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.filter {
+  padding: 6px 14px;
+  border: 1px solid #cdbfa9;
+  border-radius: 999px;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.count {
+  color: #6b5a48;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.project {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 16px;
+  border: 1px solid #e6dccd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.project-name {
+  white-space: nowrap;
+}
+
+.project-year {
+  color: #6b5a48;
 }
 
 .error {

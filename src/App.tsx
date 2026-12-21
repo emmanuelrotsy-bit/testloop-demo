@@ -1,11 +1,18 @@
 import { useState } from 'react'
 import { Home } from './pages/Home'
+import { Realisations } from './pages/Realisations'
 import { Contact } from './pages/Contact'
 import './App.css'
 
-type Page = 'accueil' | 'contact'
+type Page = 'accueil' | 'realisations' | 'contact'
 
-/** Petite app de démonstration pour TestLoop : deux pages, navigation sans routeur. */
+const PAGES: { value: Page; label: string }[] = [
+  { value: 'accueil', label: 'Accueil' },
+  { value: 'realisations', label: 'Réalisations' },
+  { value: 'contact', label: 'Contact' },
+]
+
+/** Petite app de démonstration pour TestLoop : trois pages, navigation sans routeur. */
 export default function App() {
   const [page, setPage] = useState<Page>('accueil')
 
@@ -14,15 +21,22 @@ export default function App() {
       <header className="header">
         <span className="logo">Atelier Lumière</span>
         <nav className="nav">
-          <button className={page === 'accueil' ? 'active' : ''} onClick={() => setPage('accueil')}>
-            Accueil
-          </button>
-          <button className={page === 'contact' ? 'active' : ''} onClick={() => setPage('contact')}>
-            Contact
-          </button>
+          {PAGES.map((p) => (
+            <button
+              key={p.value}
+              className={page === p.value ? 'active' : ''}
+              onClick={() => setPage(p.value)}
+            >
+              {p.label}
+            </button>
+          ))}
         </nav>
       </header>
-      <main className="main">{page === 'accueil' ? <Home /> : <Contact />}</main>
+      <main className="main">
+        {page === 'accueil' && <Home />}
+        {page === 'realisations' && <Realisations />}
+        {page === 'contact' && <Contact />}
+      </main>
       <footer className="footer">© 2026 Atelier Lumière — application de démonstration TestLoop</footer>
     </div>
   )

@@ -4,11 +4,7 @@ Petite application Vite + React utilisée comme projet de démonstration de Test
 demande des corrections depuis l'extension, Claude les fait dans une sandbox, le dev reçoit une PR
 brouillon sur une branche `tester/*`.
 
-Deux pages (Accueil, Contact) et quelques défauts volontaires à faire corriger :
-
-- le titre de la page d'accueil est trop petit ;
-- le bouton « Envoyer » du formulaire de contact est collé au champ Message ;
-- le message d'erreur de l'e-mail est en anglais.
+Trois pages : Accueil, Réalisations (filtrables par catégorie) et Contact.
 
 ```bash
 pnpm install
@@ -16,3 +12,5 @@ pnpm dev      # http://localhost:5173
 pnpm build    # vérification de types et build
 pnpm lint
 ```
+
+La branche `main` est protégée : toute modification passe par une PR relue.
