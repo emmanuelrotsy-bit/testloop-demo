@@ -27,7 +27,12 @@ export function Realisations() {
       <h1>Nos réalisations</h1>
       <div className="filters">
         {FILTERS.map((f) => (
-          <button key={f.value} className="filter" onClick={() => setFilter(f.value)}>
+          <button
+            key={f.value}
+            className={f.value === filter ? 'filter filter-active' : 'filter'}
+            aria-pressed={f.value === filter}
+            onClick={() => setFilter(f.value)}
+          >
             {f.label}
           </button>
         ))}

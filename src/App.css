@@ -109,6 +109,12 @@
   cursor: pointer;
 }
 
+.filter-active {
+  border-color: #c2611f;
+  background: #c2611f;
+  color: #fff;
+}
+
 .count {
   color: #6b5a48;
 }
