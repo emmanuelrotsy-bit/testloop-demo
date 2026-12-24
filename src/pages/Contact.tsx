@@ -8,7 +8,7 @@ export function Contact() {
     event.preventDefault()
     const data = new FormData(event.currentTarget)
     if (!String(data.get('email') ?? '').includes('@')) {
-      setError('Please enter a valid email address.')
+      setError('Veuillez saisir une adresse e-mail valide.')
       return
     }
     setError(null)
